@@ -1,0 +1,23 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <title>Пошук пристрою</title>
+</head>
+<body>
+    <h1>Пошук пристрою за ID</h1>
+    <form action="/search" method="post">
+        <div>
+            <label>ID пристрою:</label>
+            <input type="number" name="id" required />
+        </div>
+        <div>
+            <label>
+                <input type="checkbox" name="has_photo" />
+                Додати посилання на фото до опису
+            </label>
+        </div>
+        <button type="submit">Знайти</button>
+    </form>
+</body>
+</html>
